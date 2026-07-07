@@ -1,0 +1,1 @@
+# kiriligan-sonning-kvadratini-qaytaruvchi
